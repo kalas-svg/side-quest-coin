@@ -1,0 +1,10 @@
+{
+  "name": "Servo (Devnet Test)",
+  "symbol": "SRVOTEST",
+  "description": "The practice token for Side Quest Coin. Servo is the motor that moves the side quests. I have a plan. Also, I have six other plans. Solana devnet only; no financial value.",
+  "attributes": [
+    { "trait_type": "Project", "value": "Side Quest Coin" },
+    { "trait_type": "Network", "value": "Solana devnet" },
+    { "trait_type": "Mascot", "value": "Sprocket, the robot inventor" }
+  ]
+}

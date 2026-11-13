@@ -1,0 +1,24 @@
+.private/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# Local practice sessions and progress belong to this checkout only.
+/devnet-session.json
+/devnet-report.json
+/practice-progress.json
+/PRACTICE-NOTES.txt
+
+# Local credentials and wallet exports must never enter the repository.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*keypair*.json
+*secret-key*.json
+*seed-phrase*
+
+.DS_Store

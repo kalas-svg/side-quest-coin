@@ -1,0 +1,15 @@
+{
+  "checkedOn": "2026-11-11",
+  "sources": [
+    { "url": "https://solana.com/docs/references/clusters", "supports": "Devnet, free test SOL, possible ledger resets and public RPC limits" },
+    { "url": "https://solana.com/docs/tokens/quickstart", "supports": "Create, mint, transfer and Token-2022 name/symbol metadata" },
+    { "url": "https://solana.com/docs/tokens/extensions/metadata", "supports": "MetadataPointer and TokenMetadata extensions" },
+    { "url": "https://solana.com/docs/references/spl-token-cli", "supports": "CLI options and separate network selection" },
+    { "url": "https://servo.network/", "supports": "Known name overlap: this project identifies its token as Servo Coin (SVO) on Polygon; our Servo / SRVO practice choice is not an unused-name claim" }
+  ],
+  "notYetChecked": [
+    "Comprehensive brand and symbol collision checks; Servo Coin (SVO) is already a known overlap",
+    "Target-wallet artwork and Token-2022 display behavior",
+    "Public metadata and image hosting choice"
+  ]
+}

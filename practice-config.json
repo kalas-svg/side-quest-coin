@@ -1,0 +1,51 @@
+{
+  "status": "draft-for-review",
+  "brand": {
+    "name": "Side Quest Coin",
+    "tokenName": "Servo",
+    "symbol": "SRVO",
+    "tokenStory": "Servo is the motor that moves the side quests.",
+    "tagline": "Side Quest Coin. Powered by Servo.",
+    "namingStatus": "user-selected-for-practice-known-name-overlap",
+    "mascot": "little robot inventor",
+    "candidateMascotName": "Sprocket",
+    "motto": "I have a plan. Also, I have six other plans.",
+    "destinations": [
+      { "name": "Commons Square", "interest": "community organizing" },
+      { "name": "Rewilding Grove", "interest": "environmentalism" },
+      { "name": "Heritage Hall", "interest": "historic preservation" },
+      { "name": "Scheme Shack", "interest": "money-making schemes" }
+    ]
+  },
+  "practiceToken": {
+    "network": "devnet",
+    "rpcUrl": "https://api.devnet.solana.com",
+    "displayName": "Servo (Devnet Test)",
+    "symbol": "SRVOTEST",
+    "program": "Token-2022",
+    "extensions": ["MetadataPointer", "TokenMetadata"],
+    "proposedSupply": "3600000",
+    "supplyStatus": "user-selected-for-practice",
+    "displaySupply": "3,600,000.000000",
+    "decimals": 6,
+    "mintAuthorityPolicy": "retain in a dedicated practice wallet while learning",
+    "freezeAuthority": null,
+    "metadataPolicy": "editable during practice; public image URI to be selected later",
+    "transferFees": false,
+    "financialValue": "none"
+  },
+  "boundaries": {
+    "realMoneySpendingAuthorized": false,
+    "mainnetCreationAuthorized": false,
+    "financialCommitmentsAuthorized": false
+  },
+  "milestones": [
+    "Finalize any remaining mascot and practice setup details (Servo / SRVO and 3,600,000.000000 test tokens selected)",
+    "Create a separate local devnet-only practice wallet; never use a real-asset wallet",
+    "Request free devnet SOL; if unavailable, wait or use a local validator",
+    "Create the mint and metadata, then issue the selected practice supply of 3,600,000.000000 SRVOTEST",
+    "Transfer 6 SRVOTEST to a second practice wallet and verify both balances",
+    "Save the mint address, transaction links, authority settings, and screenshots",
+    "Prepare a portfolio case study with an explicit practice-network label"
+  ]
+}
