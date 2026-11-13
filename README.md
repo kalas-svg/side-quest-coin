@@ -21,11 +21,31 @@ The town has four destinations:
 
 ## Current status — November 13, 2026
 
-**The devnet token has not been created.** The project artwork, runner, settings, and local practice wallets have been prepared. Free devnet funding is currently blocked at the faucet access step, and no deposit has been confirmed. The automatic RPC faucet also failed to provide test SOL. A reserved mint address is only a locally generated identifier until a creation transaction succeeds.
+**The first devnet practice exercise is complete.** Servo (Devnet Test), symbol SRVOTEST, was created with **3,600,000.000000 tokens**, and a **6.000000-token** transfer to a second practice wallet was verified. Creation, issuance, and transfer all reached finalized commitment. Only free test SOL was used.
 
-No real money has been spent. This repository contains a learning experiment with **no financial value**, no market-price claim, and no live-token launch. Any future spending, live token, or financial commitment is a separate decision requiring the project owner's approval.
+No real money has been spent. This repository contains a learning experiment with **no financial value**, no market-price claim, and no live-token launch. Creating a live token or making token-related financial commitments requires separate approval from the project owner. The practice runner has no paid funding path.
 
 The public brand choice is **Servo / SRVO**, under the **Side Quest Coin** project name. There is a known naming overlap: another project calls its token [Servo Coin (SVO)](https://servo.network/). This project does not claim an unused or exclusive name. Broader naming checks remain open before any public token launch.
+
+### Verified owner-session snapshot
+
+Verified on **November 13, 2026 at 3:21 p.m. Eastern (20:21 UTC)**, at finalized slot **521,942,855**. [View the practice mint on Solana Explorer](https://explorer.solana.com/address/EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ?cluster=devnet).
+
+| Observed result | Amount (SRVOTEST) |
+| --- | --- |
+| Total supply | **3,600,000.000000** |
+| [Issuer balance](https://explorer.solana.com/address/B7fuENQQd1GEwBtxWv9GDQPoo2WN839PSCEmW4R2oh5W?cluster=devnet) | **3,599,994.000000** |
+| [Recipient balance](https://explorer.solana.com/address/DPe8rpCf9u4fNq8qbyewAjojucyPogGPTyGcf3As1w74?cluster=devnet) | **6.000000** |
+
+The finalized transactions are:
+
+- [Create the mint and metadata](https://explorer.solana.com/tx/4xGpMyUE7HKgFESmQ8WaA1iWbguos3SvJcqVmXZm2FenW4Hxxvwijr3A6kTwLWL7PR929kSiZ6ssaGtKwSK2HmWq?cluster=devnet).
+- [Issue the selected practice supply](https://explorer.solana.com/tx/4Vm4qaBEm6tRXZPyCTzgReQAeaUV1SLfrhYrknHCkqChn5yJkfg2ZCSGhGeFwG4zpcosWxUnpdoFaaLq9vv6cxKM?cluster=devnet).
+- [Transfer six practice tokens](https://explorer.solana.com/tx/3bXfnJeMd93kfSoC7SyBrjkH6meWKZjmcMiH6AtrEkVDqtw42LgpaXxsdQs8vHTbDsFUVFfenZ2waTNp51QmaDK2?cluster=devnet).
+
+The issuer retains minting, metadata-update, and metadata-pointer permission. The verified mint has no freeze authority or transfer-fee extension. Its name and symbol are present; the artwork URI remains empty while public hosting is pending.
+
+The [machine-readable results](docs/devnet-results.json) are a read-only snapshot of the project owner's completed session. They do not configure a fresh clone: follow the setup below to generate your own practice wallets and token. Balances and metadata can change later, and devnet can reset.
 
 ## The practice token
 
@@ -91,7 +111,7 @@ After the faucet reports success, check for a confirmed deposit:
 npm run devnet -- status
 ```
 
-Proceed when the practice payer has test SOL. The runner also contains a guarded `fund` command for a single automatic free request, but the official RPC faucet has been unavailable during this project's attempt; the browser faucet is the route used for the current exercise.
+Proceed when the practice payer has test SOL. The runner also contains a guarded `fund` command for a single automatic free request. The official RPC faucet was unavailable during the owner's initial setup; the browser faucet is the recommended free route for a fresh clone.
 
 ### 4. Create, issue, and transfer on devnet
 
@@ -127,7 +147,8 @@ The expected finished result is a supply of **3,600,000.000000 SRVOTEST**, an is
 - [sources.json](sources.json) records the reference material and checks still open.
 - [concept-preview.html](concept-preview.html) and the PNG previews show the current world and mascot concept.
 - [metadata/servo.devnet.json](metadata/servo.devnet.json) is a local metadata draft with artwork hosting still pending.
+- [docs/devnet-results.json](docs/devnet-results.json) records public evidence from the completed owner session, separate from fresh-clone configuration and local runtime records.
 
-The next portfolio milestone is a short case study connecting the personal story, pixel world, and token experiment. After the devnet exercise succeeds, add verified transaction links, a balance screenshot, and a plain-language explanation of what was learned. Each town destination can later open a real project page. Public artwork hosting and an online portfolio site can follow once their presentation and hosting choices are settled.
+The completed devnet exercise provides a verified example for a short portfolio case study connecting the personal story, pixel world, and token experiment. The next steps are a balance screenshot and a plain-language explanation of what was learned, using the transaction links and results above as evidence. Each town destination can later open a real project page. Public artwork hosting and an online portfolio site can follow once their presentation and hosting choices are settled.
 
 The source material for this workflow is Solana's [token quickstart](https://solana.com/docs/tokens/quickstart), [Token-2022 metadata guide](https://solana.com/docs/tokens/extensions/metadata), and [network reference](https://solana.com/docs/references/clusters). Current local progress files and wallet sessions are intentionally excluded from the repository.

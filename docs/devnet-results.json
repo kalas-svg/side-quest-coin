@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "recordType": "completed-owner-devnet-session",
+  "readOnlySnapshot": true,
+  "notice": "Public evidence from the project owner's completed practice session. This file is not runtime configuration: fresh clones must prepare their own wallets and mint. State can change later, and Solana devnet can reset.",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "commitment": "finalized",
+  "checkedAt": "2026-11-13T20:21:22.580Z",
+  "slot": 521942855,
+  "exerciseComplete": true,
+  "financialValue": "none",
+  "token": {
+    "name": "Servo (Devnet Test)",
+    "symbol": "SRVOTEST",
+    "decimals": 6,
+    "mint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "supplyRaw": "3600000000000",
+    "supplyDisplay": "3600000.000000"
+  },
+  "balances": {
+    "issuer": {
+      "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+      "tokenAccount": "B7fuENQQd1GEwBtxWv9GDQPoo2WN839PSCEmW4R2oh5W",
+      "amountRaw": "3599994000000",
+      "amountDisplay": "3599994.000000",
+      "explorer": "https://explorer.solana.com/address/B7fuENQQd1GEwBtxWv9GDQPoo2WN839PSCEmW4R2oh5W?cluster=devnet"
+    },
+    "recipient": {
+      "owner": "9o7xP6tgeBoT3xi4WeUDZCDfRQtMXoVZQmfUVTjopMTf",
+      "tokenAccount": "DPe8rpCf9u4fNq8qbyewAjojucyPogGPTyGcf3As1w74",
+      "amountRaw": "6000000",
+      "amountDisplay": "6.000000",
+      "explorer": "https://explorer.solana.com/address/DPe8rpCf9u4fNq8qbyewAjojucyPogGPTyGcf3As1w74?cluster=devnet"
+    }
+  },
+  "authorities": {
+    "mint": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "metadataUpdate": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "metadataPointer": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "freeze": null
+  },
+  "metadata": {
+    "address": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "name": "Servo (Devnet Test)",
+    "symbol": "SRVOTEST",
+    "uri": "",
+    "additionalMetadata": []
+  },
+  "extensions": [
+    "MetadataPointer",
+    "TokenMetadata"
+  ],
+  "artwork": {
+    "status": "pending",
+    "pendingReason": "No public image or metadata hosting has been selected; the on-chain URI is intentionally empty during this free practice exercise."
+  },
+  "transactions": [
+    {
+      "operation": "create",
+      "signature": "4xGpMyUE7HKgFESmQ8WaA1iWbguos3SvJcqVmXZm2FenW4Hxxvwijr3A6kTwLWL7PR929kSiZ6ssaGtKwSK2HmWq",
+      "confirmationCommitment": "finalized",
+      "confirmedSlot": 521942728,
+      "confirmedAt": "2026-11-13T20:20:52.577Z",
+      "explorer": "https://explorer.solana.com/tx/4xGpMyUE7HKgFESmQ8WaA1iWbguos3SvJcqVmXZm2FenW4Hxxvwijr3A6kTwLWL7PR929kSiZ6ssaGtKwSK2HmWq?cluster=devnet"
+    },
+    {
+      "operation": "mint",
+      "signature": "4Vm4qaBEm6tRXZPyCTzgReQAeaUV1SLfrhYrknHCkqChn5yJkfg2ZCSGhGeFwG4zpcosWxUnpdoFaaLq9vv6cxKM",
+      "confirmationCommitment": "finalized",
+      "confirmedSlot": 521942766,
+      "confirmedAt": "2026-11-13T20:21:01.594Z",
+      "explorer": "https://explorer.solana.com/tx/4Vm4qaBEm6tRXZPyCTzgReQAeaUV1SLfrhYrknHCkqChn5yJkfg2ZCSGhGeFwG4zpcosWxUnpdoFaaLq9vv6cxKM?cluster=devnet"
+    },
+    {
+      "operation": "transfer",
+      "signature": "3bXfnJeMd93kfSoC7SyBrjkH6meWKZjmcMiH6AtrEkVDqtw42LgpaXxsdQs8vHTbDsFUVFfenZ2waTNp51QmaDK2",
+      "confirmationCommitment": "finalized",
+      "confirmedSlot": 521942834,
+      "confirmedAt": "2026-11-13T20:21:17.923Z",
+      "explorer": "https://explorer.solana.com/tx/3bXfnJeMd93kfSoC7SyBrjkH6meWKZjmcMiH6AtrEkVDqtw42LgpaXxsdQs8vHTbDsFUVFfenZ2waTNp51QmaDK2?cluster=devnet"
+    }
+  ],
+  "explorer": {
+    "mint": "https://explorer.solana.com/address/EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ?cluster=devnet",
+    "issuer": "https://explorer.solana.com/address/7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY?cluster=devnet",
+    "recipient": "https://explorer.solana.com/address/9o7xP6tgeBoT3xi4WeUDZCDfRQtMXoVZQmfUVTjopMTf?cluster=devnet",
+    "issuerTokenAccount": "https://explorer.solana.com/address/B7fuENQQd1GEwBtxWv9GDQPoo2WN839PSCEmW4R2oh5W?cluster=devnet",
+    "recipientTokenAccount": "https://explorer.solana.com/address/DPe8rpCf9u4fNq8qbyewAjojucyPogGPTyGcf3As1w74?cluster=devnet"
+  }
+}
