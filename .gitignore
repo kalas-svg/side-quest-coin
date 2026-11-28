@@ -8,6 +8,11 @@ __pycache__/
 # Local practice sessions and progress belong to this checkout only.
 /devnet-session.json
 /devnet-report.json
+/pool-devnet-report.json
+/pool-create-session.json
+/pool-create-report.json
+/pool-trade-session.json
+/pool-trade-report.json
 /practice-progress.json
 /PRACTICE-NOTES.txt
 

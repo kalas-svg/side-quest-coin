@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "recordType": "unsigned-devnet-pool-preparation",
+  "readOnlySnapshot": true,
+  "notice": "A successful unsigned simulation, not a created pool or a completed trade. Hypothetical simulation balances are separate from actual on-chain balances. Devnet assets have no financial value. This record is not a signed transaction.",
+  "checkedAt": "2026-11-28T16:32:08.324Z",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "commitment": "finalized",
+  "software": {
+    "raydiumSdk": "0.2.87-alpha",
+    "solanaWeb3": "1.98.4",
+    "poolConfigSha256": "f93ee66536f56001d9174faf291f0e102a5de4941a4b166ac2fb0172b2724a66"
+  },
+  "proposal": {
+    "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "poolProgram": "DRaycpLY18LhpbydsBWbVJtxpNv9oXPgjRSfpF2bWpYb",
+    "feeAccount": "3oE58BKVt8KuYkGxx8zBojugnymWmBiyafWgMrnb6eYy",
+    "ammConfig": "5MxLgy9oPdTC3YgkiePHqr3EoCRD9uLVYRQS2ANAs7wy",
+    "servoMint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "servoAmountRaw": "36000000000",
+    "servoAmountDisplay": "36000.000000",
+    "nativeMint": "So11111111111111111111111111111111111111112",
+    "wrappedSolAmountRaw": "50000000",
+    "testSolAmountDisplay": "0.050000000",
+    "tradeFeeRate": "2500",
+    "tradeFeeDenominator": "1000000",
+    "creatorFeeEnabled": false,
+    "maximumTotalDebitLamports": "300000000",
+    "minimumRemainingLamports": "100000000",
+    "proposedPoolId": "CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd"
+  },
+  "simulation": {
+    "contextSlot": 527288427,
+    "err": null,
+    "unsigned": true,
+    "sigVerify": false,
+    "replaceRecentBlockhash": true,
+    "unitsConsumed": 88553,
+    "validatedResult": {
+      "payerPostLamports": "263774920",
+      "totalDebitLamports": "230774560",
+      "remainingLamports": "263774920",
+      "includesNetworkFee": true,
+      "creationFeeLamports": "150000000",
+      "reserveLamports": "50000000",
+      "networkFeeLamports": "5000",
+      "rentCreatedLamports": "30769560",
+      "rentByAccount": {
+        "poolState": "3886200",
+        "vault0": "1488440",
+        "vault1": "1488440",
+        "lpMint": "1066800",
+        "observation": "21351240",
+        "issuerLpAccount": "1488440"
+      },
+      "creatorFeeEnabled": false,
+      "poolStatus": 0,
+      "issuerTokenPostBalanceRaw": "3563994000000",
+      "token0ReserveRaw": "50000000",
+      "token1ReserveRaw": "36000000000",
+      "issuerLpBalanceRaw": "1341640686",
+      "lockedLpBaseUnits": "100",
+      "temporaryWrappedSolAccountClosed": true,
+      "temporaryWrappedSolClosureRepresentation": "empty-zero-lamport-system-account"
+    }
+  },
+  "actualState": {
+    "beforeSlot": 527288423,
+    "afterSlot": 527288427,
+    "payerLamports": "494549480",
+    "issuerTokenAmountRaw": "3599994000000",
+    "recipientTokenAmountRaw": "6000000",
+    "tokenSupplyRaw": "3600000000000",
+    "proposedPoolExists": false,
+    "unchanged": {
+      "payerBalance": true,
+      "issuerTokenBalance": true,
+      "recipientTokenBalance": true,
+      "tokenSupply": true,
+      "poolAndDerivedAccountsStillAbsent": true
+    }
+  },
+  "execution": {
+    "signingPerformed": false,
+    "broadcastPerformed": false,
+    "poolCreated": false,
+    "transactionSignature": null
+  },
+  "sources": [
+    "https://github.com/raydium-io/raydium-sdk-V2-demo/blob/master/src/cpmm/createCpmmPool.ts",
+    "https://github.com/raydium-io/raydium-docs-v1/blob/main/reference/program-addresses.mdx",
+    "https://github.com/raydium-io/raydium-cp-swap/blob/master/programs/cp-swap/src/utils/token.rs"
+  ]
+}

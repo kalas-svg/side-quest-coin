@@ -4,15 +4,22 @@
   "private": true,
   "type": "module",
   "description": "Devnet-only Servo practice token for Side Quest Coin",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "devnet": "node devnet.mjs",
+    "pool": "node pool-devnet.mjs",
+    "pool:create": "node pool-create-devnet.mjs",
+    "pool:trade": "node pool-trade-devnet.mjs",
     "preflight": "python3 preflight.py",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@solana/web3.js": "1.98.4",
+    "@raydium-io/raydium-sdk-v2": "0.2.87-alpha",
     "@solana/spl-token": "0.4.15",
-    "@solana/spl-token-metadata": "0.1.6"
+    "@solana/spl-token-metadata": "0.1.6",
+    "@solana/web3.js": "1.98.4",
+    "bn.js": "5.2.5"
   }
 }

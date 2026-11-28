@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "status": "preparation-and-simulation-only",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "expectedGenesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "commitment": "finalized",
+  "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+  "tokenA": {
+    "mint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "amountRaw": "36000000000"
+  },
+  "tokenB": {
+    "mint": "So11111111111111111111111111111111111111112",
+    "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 9,
+    "amountRaw": "50000000"
+  },
+  "pool": {
+    "programId": "DRaycpLY18LhpbydsBWbVJtxpNv9oXPgjRSfpF2bWpYb",
+    "feeAccount": "3oE58BKVt8KuYkGxx8zBojugnymWmBiyafWgMrnb6eYy",
+    "ammConfig": "5MxLgy9oPdTC3YgkiePHqr3EoCRD9uLVYRQS2ANAs7wy",
+    "configIndex": 0,
+    "tradeFeeRate": "2500",
+    "createPoolFeeLamports": "150000000",
+    "creatorFeeEnabled": false,
+    "startTime": "0"
+  },
+  "budget": {
+    "maximumTotalDebitLamports": "300000000",
+    "minimumRemainingLamports": "100000000"
+  },
+  "boundaries": {
+    "realMoneySpendingAuthorized": false,
+    "mainnetCreationAuthorized": false,
+    "financialCommitmentsAuthorized": false,
+    "broadcastEnabled": false
+  }
+}

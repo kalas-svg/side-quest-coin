@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "status": "devnet-buy-sell-authorized",
+  "operation": "tiny-buy-then-sell",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "expectedGenesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+  "poolId": "CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd",
+  "buyInputLamports": "100000",
+  "slippageBps": 50,
+  "budget": {
+    "maximumTotalDebitLamports": "10000000",
+    "minimumRemainingLamports": "200000000"
+  },
+  "authorization": {
+    "userInstruction": "ok start step 4",
+    "devnetTradesAuthorized": true,
+    "realMoneySpendingAuthorized": false,
+    "mainnetCreationAuthorized": false,
+    "financialCommitmentsAuthorized": false,
+    "liquidityRemovalAuthorized": false,
+    "lpLockOrBurnAuthorized": false
+  }
+}

@@ -19,7 +19,24 @@ The town has four destinations:
 | Heritage Hall | Historic preservation and giving old places another chapter |
 | Scheme Shack | Playful, overcomplicated money-making experiments |
 
-## Current status — November 13, 2026
+## Current status — November 28, 2026
+
+**The devnet practice pool and a tiny buy/sell exercise are complete.** The buy used **0.000100000 test SOL** and received **71.677004 SRVOTEST**. Selling exactly those tokens returned **0.000099501 test SOL**. Both transactions finalized and their actual balances were verified separately from the unsigned simulations.
+
+| Trade result | Finalized slot | Receipt |
+| --- | --- | --- |
+| Buy 71.677004 SRVOTEST | 527,297,107 | [Buy transaction](https://explorer.solana.com/tx/qWmTf3eie7ro5L81mXqHA2wKg6wkRoHQ6P1V9cCgqb7AyurNeqx8wTqqASgoLBKuvGnAbgQUj5n32q2SRsrbZFv?cluster=devnet) |
+| Sell 71.677004 SRVOTEST | 527,297,116 | [Sell transaction](https://explorer.solana.com/tx/4cQXAXfGxQeb7v6ntPxLSCJrejnzyRQtZKvDExL9Jm99B236rqGBJawT324a55mfJLehrGPc65LR3pF5BbCr5wdx?cluster=devnet) |
+
+The buy/sell wallet debit was **0.000010499 test SOL**: a **0.000000499** difference between buy input and sell output, plus **0.000010000** in network fees. The practice payer now holds **0.263764421 test SOL**. The [public trade snapshot](docs/pool-trade-results.json) records both receipts and the checked balances. All assets are devnet test assets with no financial value; no real-money funding was used.
+
+The pool was created earlier with **36,000.000000 SRVOTEST + 0.050000000 test SOL** (wrapped as WSOL), finalized at slot **527,293,617**. Creation debited **0.230774560 test SOL**, including its reserve, creation charge, account deposits, and network fee. After the buy and sell, its actual vault balances are **36,000.000000 SRVOTEST + 0.050000499 test SOL**, including accrued protocol and fund fees. No liquidity has been withdrawn.
+
+[View the pool](https://explorer.solana.com/address/CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd?cluster=devnet), [view the finalized creation transaction](https://explorer.solana.com/tx/4kb95fVsyinByP2TUjD63sT8sTyjcWAuvyYFJfmo6Mxm2Ti23bc8nHwB4g9QoPM2t8LFsPgBfqiGVhPGK6EptzWp?cluster=devnet), or inspect the [public creation snapshot](docs/pool-creation-results.json).
+
+The current token distribution is **3,563,994.000000** in the issuer wallet, **6.000000** in the recipient wallet, and **36,000.000000** in the pool, preserving the **3,600,000.000000** total supply. The sell restored the issuer's pre-trade Servo balance. The issuer still holds all **1.341640686 LP tokens**, the pool's receipt for its liquidity contribution. Mint and metadata authorities remain with the practice issuer. A separately reviewed devnet liquidity withdrawal can be the next exercise.
+
+## Earlier token exercise — November 13, 2026
 
 **The first devnet practice exercise is complete.** Servo (Devnet Test), symbol SRVOTEST, was created with **3,600,000.000000 tokens**, and a **6.000000-token** transfer to a second practice wallet was verified. Creation, issuance, and transfer all reached finalized commitment. Only free test SOL was used.
 
@@ -69,6 +86,61 @@ The [machine-readable results](docs/devnet-results.json) are a read-only snapsho
 The selected issuance is the amount this runner is designed to create. Because the issuer retains minting permission, the token does not have an immutable supply. Name and symbol are stored on the mint; the local [metadata draft](metadata/servo.devnet.json) has not been publicly hosted or attached as an artwork URI.
 
 Devnet is a public practice network. Its test SOL pays practice account deposits and transaction fees, and its assets have no financial value. Devnet can reset, and free faucets or public endpoints can be unavailable. See [Solana's network guide](https://solana.com/docs/references/clusters).
+
+## Pool rehearsal: preparation and simulation
+
+The pool tools are specific to the project owner's recorded mint, wallets, and pool. They are not configured by the fresh-wallet token setup below. A fresh clone can run the offline tests and inspect the public snapshots, but cannot use its newly generated wallets with these pool commands; the owner's private keys and runtime journals are not published.
+
+The preparation stage rehearsed a **Raydium CPMM pool on Solana devnet** using the existing Servo practice mint. The selected starting amounts are **36,000.000000 SRVOTEST** and **0.050000000 free test SOL**, wrapped for the pool as devnet WSOL. These are rehearsal inputs with no financial value.
+
+The [pool configuration](pool-config.json) pins the official devnet endpoint, full genesis hash, existing practice payer and mint, Raydium's devnet program and fee accounts, and the selected amounts. The maximum total test-SOL debit is **0.300000000**, with at least **0.100000000** required to remain in the practice wallet. Current configuration requires a **0.150000000 test-SOL** creation fee and a **0.25%** pool trade fee; the optional extra creator fee is disabled. Account deposits and the network fee are checked separately.
+
+```sh
+npm run pool -- status
+npm run pool -- simulate
+```
+
+This stage is **preparation and unsigned simulation only**. It does not read wallet secret files, sign or broadcast transactions, create a pool, or move assets. It has no sending command. Simulation uses the public practice wallet address and records its results separately in the local, Git-ignored `pool-devnet-report.json`. A proposed pool address or successful simulation is not evidence of an existing pool.
+
+The original token exercise and its two-wallet verification remain separate. The pool creation verifier reconciles wallet balances with pool vaults and liquidity ownership; the original two-wallet completion check alone does not cover this stage. The preparation commands require the proposed pool to be absent and intentionally stop once that pool exists.
+
+**Preparation verified November 28, 2026 at 11:32 a.m. Eastern.** The unsigned simulation succeeded at finalized slot **527,288,427**. Its hypothetical total debit was **0.230774560 test SOL**, including the 0.050000000 pool reserve, 0.150000000 creation charge, 0.030769560 in account deposits, and one 0.000005000 network fee. The hypothetical remaining wallet balance was **0.263774920 test SOL**.
+
+The actual wallet retained **0.494549480 test SOL**, both original token balances and the total supply were unchanged, and the proposed pool accounts remained absent. No transaction was signed or broadcast. The [public preparation snapshot](docs/pool-preparation-results.json) records this evidence; it proves an unsigned rehearsal, not pool creation or completed trading.
+
+Official references: Raydium's [devnet creation example](https://github.com/raydium-io/raydium-sdk-V2-demo/blob/master/src/cpmm/createCpmmPool.ts), [canonical program addresses](https://github.com/raydium-io/raydium-docs-v1/blob/main/reference/program-addresses.mdx), and [Token-2022 extension checks](https://github.com/raydium-io/raydium-cp-swap/blob/master/programs/cp-swap/src/utils/token.rs).
+
+### Create the selected devnet pool
+
+The project owner authorized **step 3: creating the selected devnet pool**. The separate [creation configuration](pool-create-config.json) records this narrow scope. The preparation tool remains unsigned and read-only; the creation tool requires an explicit sending flag:
+
+```sh
+npm run pool:create -- create --send-devnet
+npm run pool:create -- verify
+```
+
+Creation rechecks the devnet identity, exact pool instructions, wallet balances, and budget, and simulates before using the dedicated practice payer's local key. The transaction signature is journaled before submission. A pending or uncertain attempt must be reconciled; the tool does not automatically build a replacement transaction. A matching finalized attempt is verified without depositing again.
+
+The local `pool-create-session.json` and `pool-create-report.json` belong to this checkout and are excluded from Git. Wallet keys remain under `.private/`. No new token, paid funding, mainnet deployment, token swaps, liquidity lock, or liquidity withdrawal is included in this creation command.
+
+The pool creation verifier describes the creation stage before any swaps. After trades, use the trade verifier below. The original `devnet.mjs verify` checks the earlier two-wallet-only distribution and will no longer describe the new distribution across wallets and the pool. The dated original exercise snapshot remains historical evidence of that earlier stage.
+
+### Tiny devnet buy and sell
+
+The project owner authorized **step 4: a small devnet buy followed by a sell**. The [trade configuration](pool-trade-config.json) fixes the buy at **0.000100000 test SOL**. The sell uses exactly the practice Servo received from that finalized buy. It does not sell the issuer's pre-existing token allocation. Each trade rejects an output more than **0.5% below its fresh quote**. The maximum total test-SOL debit is **0.010000000**, and at least **0.200000000** must remain in the practice wallet.
+
+```sh
+npm run pool:trade -- trade --send-devnet
+npm run pool:trade -- verify
+```
+
+Each leg checks the selected devnet pool, balances, fees, and instructions and performs an unsigned simulation before signing. Each signed attempt is recorded before its single submission. An uncertain attempt must be reconciled by its saved signature; it is never automatically sent again. A sell starts only after the buy is finalized and its actual token receipt is verified.
+
+If the public endpoint rate-limits a confirmation check, wait briefly and run `npm run pool:trade -- verify`. This checks the recorded signatures without submitting a trade. That recovery was verified in the owner's completed exercise after the endpoint interrupted the sell confirmation.
+
+The pool's fees mean a buy followed by a sell generally returns less test SOL than it started with. Network fees are additional. This exercise checks how the pool behaves; its test assets have no financial value. It includes no liquidity withdrawal, LP lock or burn, or paid funding.
+
+The separate local `pool-trade-session.json` and `pool-trade-report.json` are excluded from Git. After trades, use the trade verifier for the current balances: the earlier creation verifier intentionally requires the original reserves. The creation and preparation snapshots remain dated evidence of those earlier stages.
 
 ## Run the practice exercise
 
@@ -148,6 +220,9 @@ The expected finished result is a supply of **3,600,000.000000 SRVOTEST**, an is
 - [concept-preview.html](concept-preview.html) and the PNG previews show the current world and mascot concept.
 - [metadata/servo.devnet.json](metadata/servo.devnet.json) is a local metadata draft with artwork hosting still pending.
 - [docs/devnet-results.json](docs/devnet-results.json) records public evidence from the completed owner session, separate from fresh-clone configuration and local runtime records.
+- [pool-devnet.mjs](pool-devnet.mjs) implements the unsigned preparation stage, preserved in [docs/pool-preparation-results.json](docs/pool-preparation-results.json).
+- [pool-create-devnet.mjs](pool-create-devnet.mjs) creates only the selected devnet pool and verifies the finalized receipt; [docs/pool-creation-results.json](docs/pool-creation-results.json) records its actual creation and balances.
+- [pool-trade-devnet.mjs](pool-trade-devnet.mjs) checks and executes the limited buy/sell exercise; [docs/pool-trade-results.json](docs/pool-trade-results.json) preserves the finalized receipts, checked balances, and fee accounting.
 
 The completed devnet exercise provides a verified example for a short portfolio case study connecting the personal story, pixel world, and token experiment. The next steps are a balance screenshot and a plain-language explanation of what was learned, using the transaction links and results above as evidence. Each town destination can later open a real project page. Public artwork hosting and an online portfolio site can follow once their presentation and hosting choices are settled.
 

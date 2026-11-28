@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "recordType": "finalized-devnet-pool-creation",
+  "readOnlySnapshot": true,
+  "notice": "Public evidence from the project owner practice session, not fresh-clone configuration. Test assets have no financial value. This proves creation and checked balances; no swap or withdrawal has been performed in this exercise.",
+  "checkedAt": "2026-11-28T16:53:11.583Z",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "commitment": "finalized",
+  "authorization": {
+    "userInstruction": "step 3",
+    "scope": "Create the selected devnet pool only"
+  },
+  "transaction": {
+    "signature": "4kb95fVsyinByP2TUjD63sT8sTyjcWAuvyYFJfmo6Mxm2Ti23bc8nHwB4g9QoPM2t8LFsPgBfqiGVhPGK6EptzWp",
+    "explorer": "https://explorer.solana.com/tx/4kb95fVsyinByP2TUjD63sT8sTyjcWAuvyYFJfmo6Mxm2Ti23bc8nHwB4g9QoPM2t8LFsPgBfqiGVhPGK6EptzWp?cluster=devnet",
+    "slot": 527293617,
+    "signatureStatus": "finalized",
+    "err": null,
+    "messageHash": "0a48afc26dc8289f9a94d253844ac4d89eda891b243b9635ec7491bf21dd3c97",
+    "payerPreLamports": "494549480",
+    "payerPostLamports": "263774920",
+    "networkFeeLamports": "5000",
+    "totalDebitLamports": "230774560",
+    "remainingLamports": "263774920"
+  },
+  "poolExplorer": "https://explorer.solana.com/address/CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd?cluster=devnet",
+  "startingReserves": {
+    "servoAmountRaw": "36000000000",
+    "servoDisplay": "36000.000000",
+    "wrappedSolAmountRaw": "50000000",
+    "testSolDisplay": "0.050000000"
+  },
+  "costBreakdownLamports": {
+    "poolTestSolReserve": "50000000",
+    "creationFee": "150000000",
+    "createdAccountDeposits": "30769560",
+    "networkFee": "5000",
+    "totalDebit": "230774560"
+  },
+  "verifiedState": {
+    "network": "devnet",
+    "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+    "slot": 527293683,
+    "poolId": "CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd",
+    "programId": "DRaycpLY18LhpbydsBWbVJtxpNv9oXPgjRSfpF2bWpYb",
+    "configId": "5MxLgy9oPdTC3YgkiePHqr3EoCRD9uLVYRQS2ANAs7wy",
+    "creator": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "tradeFeeRate": "2500",
+    "createPoolFeeLamports": "150000000",
+    "creatorFeeEnabled": false,
+    "status": 0,
+    "token0Mint": "So11111111111111111111111111111111111111112",
+    "token1Mint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "token0Program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "token1Program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "observationId": "3aYtcpZqHr47fiJ7snUSjRQZXPpPvBnKJzdjtG25QFLf",
+    "vaults": [
+      {
+        "address": "4VgbSQodg1yZP9D8RvpQFMDLUbTEycsW2Ur1nbXgwcrC",
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "mint": "So11111111111111111111111111111111111111112",
+        "owner": "CXniRufdq5xL8t8jZAPxsPZDpuudwuJSPWnbcD5Y5Nxq",
+        "amountRaw": "50000000",
+        "initialized": true,
+        "frozen": false,
+        "delegate": null,
+        "closeAuthority": null
+      },
+      {
+        "address": "62P8eZksUkkc856XwyYszaxoVH6jWdRjRhvZzaQN4GXU",
+        "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+        "owner": "CXniRufdq5xL8t8jZAPxsPZDpuudwuJSPWnbcD5Y5Nxq",
+        "amountRaw": "36000000000",
+        "initialized": true,
+        "frozen": false,
+        "delegate": null,
+        "closeAuthority": null
+      }
+    ],
+    "lp": {
+      "mint": "Ejkujn1mSjj4g4Np1933oBRMxCDdmv6sWRuEPmTe93Qp",
+      "account": "7Fj2PT7DZ8bAiuew8kyCw5PSZXb4k46yxgNPd6zqxViq",
+      "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+      "mintAuthority": "CXniRufdq5xL8t8jZAPxsPZDpuudwuJSPWnbcD5Y5Nxq",
+      "freezeAuthority": null,
+      "decimals": 9,
+      "supplyRaw": "1341640686",
+      "balanceRaw": "1341640686",
+      "accountingSupplyRaw": "1341640786",
+      "initialized": true,
+      "frozen": false,
+      "delegate": null,
+      "closeAuthority": null
+    },
+    "issuerTokenBalanceRaw": "3563994000000",
+    "recipientTokenBalanceRaw": "6000000",
+    "tokenSupplyRaw": "3600000000000",
+    "temporaryWrappedSolClosed": true,
+    "payerLamportsAfter": "263774920"
+  },
+  "retainedMintAndMetadataSettings": {
+    "address": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+    "ownerProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "initialized": true,
+    "decimals": 6,
+    "supplyRaw": "3600000000000",
+    "mintAuthority": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+    "freezeAuthority": null,
+    "extensions": [
+      "MetadataPointer",
+      "TokenMetadata"
+    ],
+    "metadata": {
+      "mint": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ",
+      "name": "Servo (Devnet Test)",
+      "symbol": "SRVOTEST",
+      "uri": "",
+      "updateAuthority": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY"
+    },
+    "metadataPointer": {
+      "authority": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+      "metadataAddress": "EWGHg5JoxernTPC1KkACMhwd1FbkgZAuYddpCoaxm1aJ"
+    }
+  },
+  "liquidityAccounting": {
+    "ownerLpDisplay": "1.341640686",
+    "minimumLiquidityBaseUnitsNotMinted": "100",
+    "ownerRetainsAllMintedLpTokens": true
+  },
+  "execution": {
+    "actualPoolCreated": true,
+    "transactionFinalized": true,
+    "unsignedSimulationPassedBeforeSigning": true,
+    "simulationSlot": 527293612,
+    "separateReadOnlyVerificationPassed": true,
+    "swapsPerformed": false,
+    "withdrawalsPerformed": false,
+    "realMoneyFundingUsed": false,
+    "mainnetActionsPerformed": false
+  },
+  "validation": {
+    "offlineTestsPassed": 160,
+    "offlineTestsFailed": 0,
+    "independentReadOnlyRpcVerification": {
+      "checkedAt": "2026-11-28T16:53:27.103Z",
+      "accountContextSlot": 527293749,
+      "checksPassed": 28,
+      "checksFailed": 0
+    }
+  },
+  "sources": [
+    "https://github.com/raydium-io/raydium-sdk-V2-demo/blob/master/src/cpmm/createCpmmPool.ts",
+    "https://github.com/raydium-io/raydium-docs-v1/blob/main/reference/program-addresses.mdx",
+    "https://solana.com/developers/docs/rpc/http/sendtransaction",
+    "https://solana.com/developers/docs/rpc/http/getsignaturestatuses"
+  ]
+}

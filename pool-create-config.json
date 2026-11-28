@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "devnet-pool-creation-authorized",
+  "operation": "create-selected-cpmm-pool",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "expectedGenesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+  "expectedPoolId": "CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd",
+  "authorization": {
+    "userInstruction": "step 3",
+    "devnetPoolCreationAuthorized": true,
+    "realMoneySpendingAuthorized": false,
+    "mainnetCreationAuthorized": false,
+    "financialCommitmentsAuthorized": false
+  }
+}
