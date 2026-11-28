@@ -21,20 +21,23 @@ The town has four destinations:
 
 ## Current status — November 28, 2026
 
-**The devnet practice pool and a tiny buy/sell exercise are complete.** The buy used **0.000100000 test SOL** and received **71.677004 SRVOTEST**. Selling exactly those tokens returned **0.000099501 test SOL**. Both transactions finalized and their actual balances were verified separately from the unsigned simulations.
+**Pool creation, a tiny buy/sell, and a 1% liquidity withdrawal are complete on devnet.** The buy used **0.000100000 test SOL** and received **71.677004 SRVOTEST**. Selling exactly those tokens returned **0.000099501 test SOL**. The subsequent partial withdrawal returned **359.999663 SRVOTEST + 0.000500004 test SOL**. All transactions finalized and their actual balances were verified separately from the unsigned simulations.
 
-| Trade result | Finalized slot | Receipt |
+| Practice result | Finalized slot | Receipt |
 | --- | --- | --- |
 | Buy 71.677004 SRVOTEST | 527,297,107 | [Buy transaction](https://explorer.solana.com/tx/qWmTf3eie7ro5L81mXqHA2wKg6wkRoHQ6P1V9cCgqb7AyurNeqx8wTqqASgoLBKuvGnAbgQUj5n32q2SRsrbZFv?cluster=devnet) |
 | Sell 71.677004 SRVOTEST | 527,297,116 | [Sell transaction](https://explorer.solana.com/tx/4cQXAXfGxQeb7v6ntPxLSCJrejnzyRQtZKvDExL9Jm99B236rqGBJawT324a55mfJLehrGPc65LR3pF5BbCr5wdx?cluster=devnet) |
+| Redeem 0.013416406 LP tokens for a partial withdrawal | 527,307,710 | [Withdrawal transaction](https://explorer.solana.com/tx/2CFPUSDrs47PCxRoAX6zCDK6t7mu5BVj5W4wmGBZ1WZAJzj8NTjsvwr6NMEzLvkoEv2LBZjoqcAWBwdcXZYaayen?cluster=devnet) |
 
-The buy/sell wallet debit was **0.000010499 test SOL**: a **0.000000499** difference between buy input and sell output, plus **0.000010000** in network fees. The practice payer now holds **0.263764421 test SOL**. The [public trade snapshot](docs/pool-trade-results.json) records both receipts and the checked balances. All assets are devnet test assets with no financial value; no real-money funding was used.
+The buy/sell wallet debit was **0.000010499 test SOL**: a **0.000000499** difference between buy input and sell output, plus **0.000010000** in network fees. Immediately after those trades, the practice payer held **0.263764421 test SOL**. The [public trade snapshot](docs/pool-trade-results.json) preserves that stage's receipts and balances.
 
-The pool was created earlier with **36,000.000000 SRVOTEST + 0.050000000 test SOL** (wrapped as WSOL), finalized at slot **527,293,617**. Creation debited **0.230774560 test SOL**, including its reserve, creation charge, account deposits, and network fee. After the buy and sell, its actual vault balances are **36,000.000000 SRVOTEST + 0.050000499 test SOL**, including accrued protocol and fund fees. No liquidity has been withdrawn.
+The withdrawal redeemed **0.013416406 LP tokens**, 1% of the original owner balance rounded down, and retained **1.328224280 LP tokens**. After its **0.000005000 test-SOL** network fee, the wallet gained **0.000495004 test SOL** and now holds **0.264259425 test SOL**. The [public withdrawal snapshot](docs/pool-withdraw-results.json) records the finalized receipt and checked state. The redemption returned part of the practice deposit; the remaining shares and pool stay active. All assets are devnet test assets with no financial value; no real-money funding was used.
+
+The pool was created earlier with **36,000.000000 SRVOTEST + 0.050000000 test SOL** (wrapped as WSOL), finalized at slot **527,293,617**. Creation debited **0.230774560 test SOL**, including its reserve, creation charge, account deposits, and network fee. After the buy and sell, its vaults held **36,000.000000 SRVOTEST + 0.050000499 test SOL**. After the partial withdrawal, they hold **35,640.000337 SRVOTEST + 0.049500495 test SOL**, including accrued protocol and fund fees. The withdrawal left those fee counters unchanged.
 
 [View the pool](https://explorer.solana.com/address/CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd?cluster=devnet), [view the finalized creation transaction](https://explorer.solana.com/tx/4kb95fVsyinByP2TUjD63sT8sTyjcWAuvyYFJfmo6Mxm2Ti23bc8nHwB4g9QoPM2t8LFsPgBfqiGVhPGK6EptzWp?cluster=devnet), or inspect the [public creation snapshot](docs/pool-creation-results.json).
 
-The current token distribution is **3,563,994.000000** in the issuer wallet, **6.000000** in the recipient wallet, and **36,000.000000** in the pool, preserving the **3,600,000.000000** total supply. The sell restored the issuer's pre-trade Servo balance. The issuer still holds all **1.341640686 LP tokens**, the pool's receipt for its liquidity contribution. Mint and metadata authorities remain with the practice issuer. A separately reviewed devnet liquidity withdrawal can be the next exercise.
+The current token distribution is **3,564,353.999663** in the issuer wallet, **6.000000** in the recipient wallet, and **35,640.000337** in the pool, preserving the **3,600,000.000000** total supply. The issuer holds all remaining **1.328224280 LP tokens**, roughly 99% of the original shares. The selected LP tokens were burned by the protocol to redeem that share; the Servo supply, mint and metadata authorities, and remaining LP account were unchanged. The next project work is presenting the completed practice cycle and finishing the artwork and website.
 
 ## Earlier token exercise — November 13, 2026
 
@@ -140,7 +143,22 @@ If the public endpoint rate-limits a confirmation check, wait briefly and run `n
 
 The pool's fees mean a buy followed by a sell generally returns less test SOL than it started with. Network fees are additional. This exercise checks how the pool behaves; its test assets have no financial value. It includes no liquidity withdrawal, LP lock or burn, or paid funding.
 
-The separate local `pool-trade-session.json` and `pool-trade-report.json` are excluded from Git. After trades, use the trade verifier for the current balances: the earlier creation verifier intentionally requires the original reserves. The creation and preparation snapshots remain dated evidence of those earlier stages.
+The separate local `pool-trade-session.json` and `pool-trade-report.json` are excluded from Git. The trade verifier covers the stage after trades and before withdrawal; the earlier creation verifier intentionally requires the original reserves. Use the withdrawal verifier after a withdrawal. Each snapshot remains dated evidence of its own stage.
+
+### Small devnet liquidity withdrawal
+
+The project owner authorized a small withdrawal from the same practice pool. The [withdrawal configuration](pool-withdraw-config.json) fixes the redemption at **0.013416406 LP tokens**, or **13,416,406 base units**: 1% of the owner's original LP balance, rounded down. The remainder stays in the pool. Redeeming a share burns those LP tokens as part of the pool's withdrawal instruction; it does not burn Servo tokens or lock the remaining shares.
+
+```sh
+npm run pool:withdraw -- withdraw --send-devnet
+npm run pool:withdraw -- verify
+```
+
+The tool checks the selected devnet pool, computes the return from reserves after accrued protocol and fund fees, and simulates the exact withdrawal before opening the dedicated practice key. It sets a minimum return for each token no more than **0.5% below the fresh quote**. Temporary account deposits plus the network fee must fit within **0.010000000 test SOL**, leaving at least **0.200000000** in the wallet even before the returned SOL is credited.
+
+The selected LP amount, both token destinations, temporary wrapped-SOL refund, and unchanged Servo supply are checked. The signature is recorded before a single submission. `verify` reconciles that recorded signature without signing or submitting another withdrawal. Its local session and report are excluded from Git; earlier token, creation, and trade snapshots remain historical records.
+
+After a withdrawal, use this withdrawal verifier for current balances. The trade verifier intentionally checks the earlier LP supply and balances. This command includes no additional swaps, deposits, standalone LP burn or lock, LP-account closure, full withdrawal, or paid funding.
 
 ## Run the practice exercise
 
@@ -223,6 +241,7 @@ The expected finished result is a supply of **3,600,000.000000 SRVOTEST**, an is
 - [pool-devnet.mjs](pool-devnet.mjs) implements the unsigned preparation stage, preserved in [docs/pool-preparation-results.json](docs/pool-preparation-results.json).
 - [pool-create-devnet.mjs](pool-create-devnet.mjs) creates only the selected devnet pool and verifies the finalized receipt; [docs/pool-creation-results.json](docs/pool-creation-results.json) records its actual creation and balances.
 - [pool-trade-devnet.mjs](pool-trade-devnet.mjs) checks and executes the limited buy/sell exercise; [docs/pool-trade-results.json](docs/pool-trade-results.json) preserves the finalized receipts, checked balances, and fee accounting.
+- [pool-withdraw-devnet.mjs](pool-withdraw-devnet.mjs) checks and redeems only the selected 1% of the owner's original LP balance; [docs/pool-withdraw-results.json](docs/pool-withdraw-results.json) records the finalized withdrawal, retained shares, and returned test assets.
 
 The completed devnet exercise provides a verified example for a short portfolio case study connecting the personal story, pixel world, and token experiment. The next steps are a balance screenshot and a plain-language explanation of what was learned, using the transaction links and results above as evidence. Each town destination can later open a real project page. Public artwork hosting and an online portfolio site can follow once their presentation and hosting choices are settled.
 

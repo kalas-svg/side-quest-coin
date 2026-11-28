@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "status": "devnet-small-withdrawal-authorized",
+  "operation": "withdraw-one-percent",
+  "network": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "expectedGenesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "owner": "7BskwAmrZY57pMbaAkeLYfpd3o63TCEETMgtq1b84RLY",
+  "poolId": "CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd",
+  "lpAmountRaw": "13416406",
+  "slippageBps": 50,
+  "budget": {
+    "maximumPeakDebitLamports": "10000000",
+    "minimumRemainingLamports": "200000000"
+  },
+  "authorization": {
+    "userInstruction": "oki great. lets do it",
+    "devnetSmallWithdrawalAuthorized": true,
+    "protocolRequiredLpBurnAuthorized": true,
+    "additionalLpBurnOrLockAuthorized": false,
+    "closeLpAccountAuthorized": false,
+    "fullWithdrawalAuthorized": false,
+    "swapsAuthorized": false,
+    "realMoneySpendingAuthorized": false,
+    "mainnetCreationAuthorized": false,
+    "financialCommitmentsAuthorized": false
+  }
+}

@@ -13,6 +13,8 @@ __pycache__/
 /pool-create-report.json
 /pool-trade-session.json
 /pool-trade-report.json
+/pool-withdraw-session.json
+/pool-withdraw-report.json
 /practice-progress.json
 /PRACTICE-NOTES.txt
 

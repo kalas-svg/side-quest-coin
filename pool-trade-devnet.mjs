@@ -165,7 +165,7 @@ function quoteForState(state, direction, amount) {
 const names = ['pool', 'payer', 'issuer', 'recipient', 'mint', 'lpMint', 'lp', 'vault0', 'vault1', 'temporary', 'observation'];
 function stateAddresses(keys, temporary) { return [keys.poolId, keys.owner, keys.issuerServoAccount, keys.recipientServoAccount, keys.servoMint,
   keys.lpMint, keys.issuerLpAccount, keys.vault0, keys.vault1, temporary ?? SystemProgram.programId, keys.observationId]; }
-async function parseState(accounts, keys, slot, checkTemporary) {
+export async function parsePoolOperationState(accounts, keys, slot, checkTemporary, validateState = validateTradeState) {
   const { CpmmPoolInfoLayout } = await import('@raydium-io/raydium-sdk-v2');
   assert(accounts.pool?.owner.toBase58() === POOL_PROGRAM && !accounts.pool.executable && accounts.pool.data.length === CpmmPoolInfoLayout.span &&
     accounts.pool.data.subarray(0, 8).equals(disc('account:PoolState')), 'The existing pool program or layout differs.');
@@ -201,17 +201,18 @@ async function parseState(accounts, keys, slot, checkTemporary) {
     creatorFees0Raw: pool.creatorFeesMintA.toString(), creatorFees1Raw: pool.creatorFeesMintB.toString(), creatorFeeEnabled: pool.enableCreatorFee,
     lpSupplyRaw: lpMint.supply.toString(), lpBalanceRaw: lp.amount.toString(), lpAccountingSupplyRaw: pool.lpAmount.toString(),
     temporaryWrappedSolClosed: !checkTemporary || isClosedSimulationAccount(accounts.temporary) };
-  validateTradeState(state); return state;
+  validateState(state); return state;
 }
-async function readState(connection, { minContextSlot, temporary } = {}) {
+export async function readPoolOperationState(connection, { minContextSlot, temporary, validateState = validateTradeState } = {}) {
   assert(connection.rpcEndpoint === DEVNET_RPC && await connection.getGenesisHash() === DEVNET_GENESIS, 'Only the full pinned devnet genesis and RPC are accepted.');
   const checked = await readPoolPreparationState(connection, { minContextSlot, requirePoolAbsent: false });
   assert(checked.proposedPoolExists && checked.ammConfig.tradeFeeRate === 2500n && checked.ammConfig.protocolFeeRate === 120000n && checked.ammConfig.fundFeeRate === 40000n,
     'The existing pool or selected fee rates changed.');
   const keys = derivePoolAddresses(), result = await connection.getMultipleAccountsInfoAndContext(stateAddresses(keys, temporary),
     { commitment: FINALIZED, minContextSlot: Math.max(minContextSlot ?? 0, checked.slot) });
-  return parseState(Object.fromEntries(names.map((name, index) => [name, result.value[index]])), keys, result.context.slot, Boolean(temporary));
+  return parsePoolOperationState(Object.fromEntries(names.map((name, index) => [name, result.value[index]])), keys, result.context.slot, Boolean(temporary), validateState);
 }
+const readState = readPoolOperationState;
 function sameState(actual, expected) {
   return Object.entries(expected).every(([key, value]) => key === 'slot' || key === 'temporaryWrappedSolClosed' || actual[key] === value);
 }
@@ -234,7 +235,7 @@ async function prepareLeg(connection, before, initial, direction, amount) {
     assert(Array.isArray(info.data) && info.data[1] === 'base64', 'Unexpected simulation account encoding.');
     return { ...info, owner: new PublicKey(info.owner), data: Buffer.from(info.data[0], 'base64') };
   });
-  const expectedAfter = await parseState(Object.fromEntries(names.map((name, index) => [name, decoded[index]])), built.addresses, result.context.slot, true);
+  const expectedAfter = await parsePoolOperationState(Object.fromEntries(names.map((name, index) => [name, decoded[index]])), built.addresses, result.context.slot, true);
   validateTradeTransition(before, expectedAfter, { direction, amountInRaw: amount, quote, networkFeeLamports: fee });
   validateTradeBudget({ initialLamports: initial.payerLamports, currentLamports: expectedAfter.payerLamports });
   const allowed = new Set([POOL_PROGRAM, SystemProgram.programId.toBase58(), TOKEN_PROGRAM_ID.toBase58(), TOKEN_2022_PROGRAM_ID.toBase58(), ComputeBudgetProgram.programId.toBase58()]);
