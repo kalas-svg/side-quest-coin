@@ -1,7 +1,7 @@
 {
   "name": "Servo",
   "symbol": "SRVO",
-  "description": "Servo is the motor that moves the side quests. Side Quest Coin is a personal, educational pixel-art project about curiosity, community, nature, historic places, and one more overcomplicated scheme. I have a plan. Also, I have six other plans.",
+  "description": "Servo is the motor that moves the side quests. Side Quest Coin is a personal, educational pixel-art project about curiosity, community, nature, historic places, and one more overcomplicated scheme. I have a plan. Also, I have six other plans. Servo will remain the intended token name, with SRVO as its symbol. For the planned launch, metadata editing will initially stay enabled to refine the robot artwork and fix wallet display issues. The standard editing permission also technically covers the name, symbol and metadata link, although no name or symbol change is planned. Capped issuance and no creator freezing are separate planned controls.",
   "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/69070069ef91c36da0f36eb91d3740be98ead441/assets/servo-icon-64.png",
   "external_url": "https://github.com/kalas-svg/side-quest-coin"
 }
