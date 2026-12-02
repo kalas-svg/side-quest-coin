@@ -15,7 +15,7 @@ The program mixes the remaining cards using pseudo-random selection. Skilled buy
 
 The First Spark is a free letter from Kalas to wallets that bought SRVO during the pool's first 24 hours and still held SRVO at the cutoff. It has [four artwork scenes](first-spark/metadata/collection.json). Eligible wallets will receive one collectible directly; there is no claim link or fee. The recipient list is checked privately against finalized Solana transactions.
 
-The gift has **not been sent yet**. Its collection address and completed transaction record will be added here after distribution.
+**All seven letters have been delivered and independently verified on finalized Solana state.** The collection is [`YE6DSdndA9j4XvBSwXM8C2bKg4XTyo6zJ7n4b8nJvxa`](https://explorer.solana.com/address/YE6DSdndA9j4XvBSwXM8C2bKg4XTyo6zJ7n4b8nJvxa). The [delivery record](first-spark/delivery-record.json) lists each letter's asset and creation transaction. Recipients do not need to connect a wallet or pay to claim their letter.
 
 > Dear first-day Side Quester,
 >

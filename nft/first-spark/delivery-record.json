@@ -1,0 +1,51 @@
+{
+  "network": "solana-mainnet-beta",
+  "collection": "YE6DSdndA9j4XvBSwXM8C2bKg4XTyo6zJ7n4b8nJvxa",
+  "collection_creation_transaction": "2AqJGuPbjY3pu4ZxdDEagzdsVsTTq4rMUSaj5FKsrc3qYBt1KzhQhccgHUZ48fBG39BXQ6KERq7zKM2EWqU3jeyF",
+  "metadata_commit": "0d54f4aa45c56f25470b99aefc3e4e4213979749",
+  "verified_at_utc": "2026-12-02T07:46:52.343Z",
+  "eligible_recipient_count": 7,
+  "verified_delivery_count": 7,
+  "eligibility": "Actual SRVO purchases during the first 24 trading hours, still held at the cutoff; supporter wallets, excluding the creator",
+  "trading_window_start_unix": 1796110175,
+  "holding_cutoff_unix": 1796196575,
+  "recipient_claim_required": false,
+  "recipient_fee_required": false,
+  "letters": [
+    {
+      "letter_number": 1,
+      "asset": "6mEjBEQBx3cHDiusr6ygW7XYZmGG3kEDb3zP4H7besjr",
+      "creation_transaction": "2cuQ5nM21o3B6RJGJ5qgXaaeAMmZWGHy4D5h3rUGdYZZAfprz3JKRTWtEghsoDBw36PHDPban3xD55VEkRYDNd1P"
+    },
+    {
+      "letter_number": 2,
+      "asset": "FdvRdJa6HUQ6m4J35pqJSkFtoPeh4SgU8e9FfddXkoxr",
+      "creation_transaction": "2YcqD1VfFjSBhkStYALaYXoyUVothrFQ8badFQAwgC966v1MtA854JtHVaNt1RHp26KSWvx7Xn1dRnZXwYG21s8w"
+    },
+    {
+      "letter_number": 3,
+      "asset": "9KF9VnVC69vPsCuBR1PbZJMFDWvA7iuCxKLVSUTuVVtJ",
+      "creation_transaction": "2K4FCxxizk4QBw4mf629guPYrCBRarXrEEiiHnp33Q9YyXbDNsQqzNp4ScNN7KwoTuo3Zadc5RTqpNzUJUkdyF9U"
+    },
+    {
+      "letter_number": 4,
+      "asset": "FTzSbHCjY7AJaxWt5cjaoPwyUCojwgTGBnSuE6qCHkUk",
+      "creation_transaction": "3TCpfayyLymsDMVBnrHekM329dTSuPs2VWhoMWcDuzhEu8ym78numLs4Z8AVJwpr2yBoDBL64yMCUsUBhfniQegs"
+    },
+    {
+      "letter_number": 5,
+      "asset": "GoTSbyqCmGft3Nw1dwZMGvbNHWH3UjoDDvkYC62n97Cz",
+      "creation_transaction": "2fVumWQVHoBzMXYyut9TVGWuVcUih9VwP7B9zubt7GvcnX5rdLbCRTYmA471e61pep4j6wVcR8fatGgzbvF427pj"
+    },
+    {
+      "letter_number": 6,
+      "asset": "AXGnr9Jq7nPdqgS21ecVngTFXyDxv4bzCkNqq6tWchFZ",
+      "creation_transaction": "2mav7m7Xx3M6FWVJ1Er8ceSoHePrGXWdAGa7zGWXR1JrkgexDNpxDe65fuiTWQHxhupxNLCTa8qrfhMBtQttjRfq"
+    },
+    {
+      "letter_number": 7,
+      "asset": "FzRLroufVbbdLWhhku3rL8igAaZNPHnbTB5WqH71tosB",
+      "creation_transaction": "CFrbmzyUNBbxkSgExh4kyf2cK2UkRErVYn45tRvY2JuovpjGgCNv7AF3ZXcx18gQMji4gH3dTwNeRgdEoJhYUFL"
+    }
+  ]
+}
