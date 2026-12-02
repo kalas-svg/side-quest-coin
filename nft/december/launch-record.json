@@ -1,6 +1,6 @@
 {
   "network": "solana-mainnet-beta",
-  "sale_status": "awaiting_bonus_funding_and_card_loading",
+  "sale_status": "bonus_funded_awaiting_card_loading",
   "creator_wallet": "Fx2mZTWW4on7xkq5d4EyVJsAjNVqb3cV5tcygF8msCTf",
   "collection": "HiPeRMq2agipNujfvpBntV9QHtg2btLQ5jxnXz6bdbcq",
   "collection_name": "Sprocket's December Pocket Cards",
@@ -22,5 +22,11 @@
   "card_price_lamports": 10000000,
   "bonus_srvo_per_original_mint": 420,
   "maximum_bonus_inventory_srvo": 91140,
+  "reward_inventory_account": "BCqq6RozpcA2CYPb1pEZn6eW2XJmXUjExAvQfQxiiFGd",
+  "reward_funding_transaction": "3mAT4HXUGNmySh9mxBTnqptPprG9RagzxBqxfy67VHT2SqG9fe4tDBHEVN85iNU3Xt6Sbo8UZaQtKsT571uWtt7z",
+  "reward_funding_debit_lamports": 72369719,
+  "reward_funding_fee_lamports": 15000,
+  "reward_funding_received_raw": "91140000000",
+  "reward_inventory_verified_finalized": true,
   "selection": "Core Candy Machine pseudo-random selection; predictability and influence limitation disclosed and accepted for December"
 }
