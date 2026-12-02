@@ -6,7 +6,7 @@
   "verified_at_utc": "2026-12-02T07:46:52.343Z",
   "eligible_recipient_count": 7,
   "verified_delivery_count": 7,
-  "eligibility": "Actual SRVO purchases during the first 24 trading hours, still held at the cutoff; supporter wallets, excluding the creator",
+  "eligibility": "Actual SRVO purchases during the first 24 trading hours, still held at the cutoff; the launch/issuer wallet is excluded",
   "trading_window_start_unix": 1796110175,
   "holding_cutoff_unix": 1796196575,
   "recipient_claim_required": false,
