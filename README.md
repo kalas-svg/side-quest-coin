@@ -6,6 +6,8 @@
 
 Side Quest Coin is a personal creative project about curiosity, unfinished plans, and the excitement of starting another side quest. Its world is a playful retro pixel-art town, explored by a little robot inventor called Sprocket, the working mascot name. Servo is the motor that moves the side quests.
 
+**Servo (SRVO) launched on Solana mainnet on December 1, 2026.** Its mint address is [`4huthQxDADUz2Kbkd6Z4LrURa5TZG2em3s8d84q9xi7t`](https://explorer.solana.com/address/4huthQxDADUz2Kbkd6Z4LrURa5TZG2em3s8d84q9xi7t). The devnet exercise below is historical practice, not the current token.
+
 ![Side Quest Coin pixel-art concept](concept-preview.png)
 
 Open [the interactive concept](concept-preview.html) in a browser, or view the [mobile preview](concept-preview-mobile.png). The concept uses a few external script libraries, so an internet connection helps it display fully.
@@ -17,9 +19,9 @@ The town has four destinations:
 | Commons Square | Community organizing and bringing people together |
 | Rewilding Grove | Environmentalism and caring for the natural world |
 | Heritage Hall | Historic preservation and giving old places another chapter |
-| Scheme Shack | Playful, overcomplicated money-making experiments |
+| Tinker Shack | Playful inventions and small creative experiments |
 
-## Current status — November 28, 2026
+## Devnet practice snapshot — November 28, 2026
 
 **Pool creation, a tiny buy/sell, and a 1% liquidity withdrawal are complete on devnet.** The buy used **0.000100000 test SOL** and received **71.677004 SRVOTEST**. Selling exactly those tokens returned **0.000099501 test SOL**. The subsequent partial withdrawal returned **359.999663 SRVOTEST + 0.000500004 test SOL**. All transactions finalized and their actual balances were verified separately from the unsigned simulations.
 
@@ -37,15 +39,15 @@ The pool was created earlier with **36,000.000000 SRVOTEST + 0.050000000 test SO
 
 [View the pool](https://explorer.solana.com/address/CSyvtBVEvL59JQDdThiY9oLjqiMh1KYEMeqHoU6AW8dd?cluster=devnet), [view the finalized creation transaction](https://explorer.solana.com/tx/4kb95fVsyinByP2TUjD63sT8sTyjcWAuvyYFJfmo6Mxm2Ti23bc8nHwB4g9QoPM2t8LFsPgBfqiGVhPGK6EptzWp?cluster=devnet), or inspect the [public creation snapshot](docs/pool-creation-results.json).
 
-The current token distribution is **3,564,353.999663** in the issuer wallet, **6.000000** in the recipient wallet, and **35,640.000337** in the pool, preserving the **3,600,000.000000** total supply. The issuer holds all remaining **1.328224280 LP tokens**, roughly 99% of the original shares. The selected LP tokens were burned by the protocol to redeem that share; the Servo supply, mint and metadata authorities, and remaining LP account were unchanged. The next project work is presenting the completed practice cycle and finishing the artwork and website.
+At that devnet snapshot, the token distribution was **3,564,353.999663** in the issuer wallet, **6.000000** in the recipient wallet, and **35,640.000337** in the pool, preserving the **3,600,000.000000** test-token supply. The issuer held all remaining **1.328224280 LP tokens**, roughly 99% of the original shares. The selected LP tokens were burned by the protocol to redeem that share; the test-token supply, mint and metadata authorities, and remaining LP account were unchanged.
 
 ## Earlier token exercise — November 13, 2026
 
 **The first devnet practice exercise is complete.** Servo (Devnet Test), symbol SRVOTEST, was created with **3,600,000.000000 tokens**, and a **6.000000-token** transfer to a second practice wallet was verified. Creation, issuance, and transfer all reached finalized commitment. Only free test SOL was used.
 
-No real money has been spent. This repository contains a learning experiment with **no financial value**, no market-price claim, and no live-token launch. Creating a live token or making token-related financial commitments requires separate approval from the project owner. The practice runner has no paid funding path.
+That earlier devnet exercise used test assets with **no financial value**. Servo has since launched on mainnet as noted above. The practice runner has no paid funding path.
 
-The public brand choice is **Servo / SRVO**, under the **Side Quest Coin** project name. There is a known naming overlap: another project calls its token [Servo Coin (SVO)](https://servo.network/). This project does not claim an unused or exclusive name. Broader naming checks remain open before any public token launch.
+The public brand choice is **Servo / SRVO**, under the **Side Quest Coin** project name. There is a known naming overlap: another project calls its token [Servo Coin (SVO)](https://servo.network/). This project does not claim an unused or exclusive name.
 
 ### Verified owner-session snapshot
 

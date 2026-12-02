@@ -1892,12 +1892,12 @@ html&gt;body{padding:0}&lt;/style&gt;
       &lt;/div&gt;
       &lt;canvas class=&quot;sq-robot&quot; width=&quot;38&quot; height=&quot;48&quot; role=&quot;img&quot; aria-label=&quot;Sprocket, a small copper robot inventor with a mint visor, sprout antenna and oversized toolbox&quot;&gt;&lt;/canvas&gt;
     &lt;/div&gt;
-    &lt;canvas class=&quot;sq-map&quot; width=&quot;336&quot; height=&quot;168&quot; role=&quot;img&quot; aria-label=&quot;A retro pixel world with a community square, rewilding grove, historic hall and business ideas stall, connected by wandering footpaths&quot;&gt;&lt;/canvas&gt;
+    &lt;canvas class=&quot;sq-map&quot; width=&quot;336&quot; height=&quot;168&quot; role=&quot;img&quot; aria-label=&quot;A retro pixel world with a community square, rewilding grove, historic hall and little inventor's workshop, connected by wandering footpaths&quot;&gt;&lt;/canvas&gt;
     &lt;div class=&quot;sq-quests&quot; role=&quot;group&quot; aria-label=&quot;Explore the four project destinations&quot;&gt;
       &lt;button type=&quot;button&quot; class=&quot;sq-quest cursor-interaction&quot; data-quest=&quot;commons&quot; aria-pressed=&quot;true&quot;&gt;Commons&lt;br&gt;Square&lt;/button&gt;
       &lt;button type=&quot;button&quot; class=&quot;sq-quest cursor-interaction&quot; data-quest=&quot;grove&quot; aria-pressed=&quot;false&quot;&gt;Rewilding&lt;br&gt;Grove&lt;/button&gt;
       &lt;button type=&quot;button&quot; class=&quot;sq-quest cursor-interaction&quot; data-quest=&quot;heritage&quot; aria-pressed=&quot;false&quot;&gt;Heritage&lt;br&gt;Hall&lt;/button&gt;
-      &lt;button type=&quot;button&quot; class=&quot;sq-quest cursor-interaction&quot; data-quest=&quot;scheme&quot; aria-pressed=&quot;false&quot;&gt;Scheme&lt;br&gt;Shack&lt;/button&gt;
+      &lt;button type=&quot;button&quot; class=&quot;sq-quest cursor-interaction&quot; data-quest=&quot;scheme&quot; aria-pressed=&quot;false&quot;&gt;Tinker&lt;br&gt;Shack&lt;/button&gt;
     &lt;/div&gt;
   &lt;/div&gt;
   &lt;script&gt;
@@ -1910,7 +1910,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         commons:&#x27;Commons Square&#x27;,
         grove:&#x27;Rewilding Grove&#x27;,
         heritage:&#x27;Heritage Hall&#x27;,
-        scheme:&#x27;Scheme Shack&#x27;
+        scheme:&#x27;Tinker Shack&#x27;
       };
       const positions = { commons:[72,52], grove:[255,42], heritage:[73,123], scheme:[260,123] };
       const state = { selected:&#x27;commons&#x27;, accent:&#x27;#d68b64&#x27; };
@@ -1997,7 +1997,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         for(const x of [49,77]){rect(c,x,110,8,11,&#x27;#4c6965&#x27;);rect(c,x+3,110,1,11,&#x27;#d3c599&#x27;);rect(c,x,115,8,1,&#x27;#d3c599&#x27;);}
         rect(c,94,108,2,30,&#x27;#d4b785&#x27;);rect(c,104,106,2,32,&#x27;#d4b785&#x27;);
         for(let y=112;y&lt;137;y+=6)rect(c,94,y,12,1,&#x27;#d4b785&#x27;);
-        // Scheme Shack: lemonade, a grand plan, and a very small cashbox.
+        // Tinker Shack: a little workshop full of small inventions.
         rect(c,240,114,39,19,&#x27;#b68a58&#x27;);rect(c,238,104,43,7,&#x27;#e6c275&#x27;);
         for(let x=240;x&lt;279;x+=10)rect(c,x,104,5,7,&#x27;#b8b087&#x27;);
         rect(c,241,111,2,6,&#x27;#b68a58&#x27;);rect(c,276,111,2,6,&#x27;#b68a58&#x27;);
