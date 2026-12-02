@@ -1,6 +1,6 @@
 {
   "network": "solana-mainnet-beta",
-  "sale_status": "bonus_funded_awaiting_card_loading",
+  "sale_status": "bonus_funded_card_loading_in_progress",
   "creator_wallet": "Fx2mZTWW4on7xkq5d4EyVJsAjNVqb3cV5tcygF8msCTf",
   "collection": "HiPeRMq2agipNujfvpBntV9QHtg2btLQ5jxnXz6bdbcq",
   "collection_name": "Sprocket's December Pocket Cards",
@@ -15,7 +15,9 @@
   "machine_creation_debit_lamports": 52165160,
   "machine_creation_fee_lamports": 85000,
   "machine_verified_finalized": true,
-  "loaded_card_slots": 0,
+  "loaded_card_slots": 18,
+  "first_card_loading_transaction": "ztANnXy21AhCjW6VNjgVf19xVQUvqesj1E3a8hgsqB78Sd4gAoRbFnoSPqanZFRHRR7UWyNH6qyLFYRYW1V5iAT",
+  "first_card_loading_verified_finalized": true,
   "card_designs": 31,
   "copies_per_design": 7,
   "maximum_cards": 217,
