@@ -1,0 +1,32 @@
+{
+  "name": "The First Spark #001",
+  "description": "Image description: Sprocket raises a golden envelope with a mint heart seal beside a tool chest in a lantern-lit town square at night.\n\nDear first-day Side Quester,\n\nOn December 1, 2026, Servo took its first little steps into the world. You were here when the lights came on. Thank you for being one of the first people to pick up SRVO and join this curious adventure.\n\nI started Side Quest Coin for the joy of following ideas wherever they lead. Sprocket and I have more corners to explore and probably six more plans than we can finish. I'm glad you found us at the beginning.\n\nThis little letter is yours to keep: a postcard from day one.\n\nWith gratitude and a few more plans,\n\nKalas\n\nSide Quest Coin · Powered by Servo",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/first-spark/images/commons-square.png",
+  "attributes": [
+    {
+      "trait_type": "District",
+      "value": "Commons Square"
+    },
+    {
+      "trait_type": "Envelope Seal",
+      "value": "Mint Heart"
+    },
+    {
+      "trait_type": "Letter Number",
+      "value": "001"
+    },
+    {
+      "trait_type": "Occasion",
+      "value": "Servo First Day"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/first-spark/images/commons-square.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
