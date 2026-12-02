@@ -1,0 +1,32 @@
+{
+  "name": "Card 25: Gift Exchange",
+  "description": "Pixel art card 25 of 31, Gift Exchange, in Commons Square. A wrapped box changes hands beside the tree. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-25.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "25"
+    },
+    {
+      "trait_type": "District",
+      "value": "Commons Square"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Gift Box"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-25.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

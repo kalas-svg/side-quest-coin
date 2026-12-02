@@ -1,0 +1,32 @@
+{
+  "name": "Card 14: Firefly Repair",
+  "description": "Pixel art card 14 of 31, Firefly Repair, in Rewilding Grove. Sprocket lends a tiny glow to a tired firefly. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-14.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "14"
+    },
+    {
+      "trait_type": "District",
+      "value": "Rewilding Grove"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Firefly"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-14.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

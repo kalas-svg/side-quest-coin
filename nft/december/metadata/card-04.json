@@ -1,0 +1,32 @@
+{
+  "name": "Card 04: Midnight Gizmo",
+  "description": "Pixel art card 04 of 31, Midnight Gizmo, in Tinker Shack. A fresh gear spins under Sprocket's work light. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-04.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "04"
+    },
+    {
+      "trait_type": "District",
+      "value": "Tinker Shack"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Gear"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-04.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Card 02: Pocket Seed",
+  "description": "Pixel art card 02 of 31, Pocket Seed, in Rewilding Grove. Sprocket tends one brave sprout with a little watering can. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-02.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "02"
+    },
+    {
+      "trait_type": "District",
+      "value": "Rewilding Grove"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Watering Can"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-02.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

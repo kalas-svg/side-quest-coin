@@ -1,0 +1,32 @@
+{
+  "name": "Card 19: Golden Ticket",
+  "description": "Pixel art card 19 of 31, Golden Ticket, in Heritage Hall. A bright ticket points toward the next room. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-19.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "19"
+    },
+    {
+      "trait_type": "District",
+      "value": "Heritage Hall"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Golden Ticket"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-19.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

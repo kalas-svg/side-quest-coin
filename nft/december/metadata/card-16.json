@@ -1,0 +1,32 @@
+{
+  "name": "Card 16: Snow Globe Engine",
+  "description": "Pixel art card 16 of 31, Snow Globe Engine, in Tinker Shack. A tiny motor makes snow swirl inside a globe. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-16.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "16"
+    },
+    {
+      "trait_type": "District",
+      "value": "Tinker Shack"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Snow Globe"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-16.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

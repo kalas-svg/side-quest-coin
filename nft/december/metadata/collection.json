@@ -1,0 +1,14 @@
+{
+  "name": "Sprocket's December Pocket Cards",
+  "description": "Thirty-one numbered Sprocket scenes from the four Side Quest districts. Seven copies of each design may be minted by buyers, up to 217 cards. Every design is in the sale from its opening; each mint gives one surprise card.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-31.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-31.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

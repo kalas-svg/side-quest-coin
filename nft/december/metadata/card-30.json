@@ -1,0 +1,32 @@
+{
+  "name": "Card 30: Bridge of Small Things",
+  "description": "Pixel art card 30 of 31, Bridge of Small Things, in Rewilding Grove. A repaired plank lets travelers cross the stream. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-30.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "30"
+    },
+    {
+      "trait_type": "District",
+      "value": "Rewilding Grove"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Bridge"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-30.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

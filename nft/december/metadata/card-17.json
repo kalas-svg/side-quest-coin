@@ -1,0 +1,32 @@
+{
+  "name": "Card 17: Cocoa Circuit",
+  "description": "Pixel art card 17 of 31, Cocoa Circuit, in Commons Square. A warm mug sits beside Sprocket's battery meter. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-17.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "17"
+    },
+    {
+      "trait_type": "District",
+      "value": "Commons Square"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Cocoa Mug"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-17.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

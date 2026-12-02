@@ -1,0 +1,32 @@
+{
+  "name": "Card 28: Broken Toy Rescue",
+  "description": "Pixel art card 28 of 31, Broken Toy Rescue, in Tinker Shack. Sprocket gives a wind-up friend a second start. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-28.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "28"
+    },
+    {
+      "trait_type": "District",
+      "value": "Tinker Shack"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Wind-up Toy"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-28.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

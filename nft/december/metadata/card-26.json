@@ -1,0 +1,32 @@
+{
+  "name": "Card 26: Evergreen Promise",
+  "description": "Pixel art card 26 of 31, Evergreen Promise, in Rewilding Grove. Sprocket ties a ribbon to a new evergreen. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-26.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "26"
+    },
+    {
+      "trait_type": "District",
+      "value": "Rewilding Grove"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Evergreen"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-26.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

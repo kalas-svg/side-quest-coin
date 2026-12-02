@@ -1,0 +1,32 @@
+{
+  "name": "Card 03: Borrowed Key",
+  "description": "Pixel art card 03 of 31, Borrowed Key, in Heritage Hall. A brass key waits on a velvet stand beside Sprocket. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-03.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "03"
+    },
+    {
+      "trait_type": "District",
+      "value": "Heritage Hall"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Brass Key"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-03.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

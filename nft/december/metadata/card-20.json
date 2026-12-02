@@ -1,0 +1,32 @@
+{
+  "name": "Card 20: Kite Test",
+  "description": "Pixel art card 20 of 31, Kite Test, in Tinker Shack. Sprocket tests a paper kite with a copper tail. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-20.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "20"
+    },
+    {
+      "trait_type": "District",
+      "value": "Tinker Shack"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Kite"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-20.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Card 31: Next Quest, Please",
+  "description": "Pixel art card 31 of 31, Next Quest, Please, in All four districts. Sprocket raises a lantern where the four paths meet. One of seven copies of this design in Sprocket's December Pocket Cards. The card number identifies its picture, not a release date.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-31.png",
+  "attributes": [
+    {
+      "trait_type": "December Card",
+      "value": "31"
+    },
+    {
+      "trait_type": "District",
+      "value": "All four districts"
+    },
+    {
+      "trait_type": "Sprocket's Prop",
+      "value": "Lantern"
+    },
+    {
+      "trait_type": "Copies of This Picture",
+      "value": "7"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/december/images/card-31.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

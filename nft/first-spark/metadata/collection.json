@@ -1,0 +1,14 @@
+{
+  "name": "The First Spark",
+  "description": "A free thank-you letter from Kalas for wallets that bought SRVO during the first 24 hours of Servo trading and still held SRVO at the cutoff. One collectible per eligible wallet; no claim or payment required.",
+  "image": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/first-spark/images/commons-square.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/kalas-svg/side-quest-coin/e9435bbf4c7dcb8b8b80ec3c01b08e484758eb93/nft/first-spark/images/commons-square.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
