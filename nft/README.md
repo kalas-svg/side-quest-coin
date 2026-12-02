@@ -7,7 +7,7 @@ Servo is the Solana token for Side Quest Coin. Its mint address is
 
 This December set has [31 numbered Sprocket scenes](december/contact-sheet.png), each with seven possible copies: **217 cards maximum**. All designs will be in the sale from its opening. A buyer mints one surprise design at a time. Card numbers identify pictures, not release dates. The current sale plan is **0.01 SOL per card**, with mint and network costs added at checkout. The original buyer is also planned to receive **420 SRVO** after a confirmed purchase. The reward is separate from the NFT and would be delivered to the same Solana wallet address.
 
-The [card metadata](december/metadata/collection.json) includes the picture's number, district, prop, and a written description. The sale is **not open yet**. A verified mint page and on-chain collection address will be published here before anyone is asked to connect a wallet or pay.
+The [card metadata](december/metadata/collection.json) includes the picture's number, district, prop, and a written description. The [December preview](https://servo-sidequest.neocities.org/) is live for browsing. The sale is **not open yet**; its mint button is disabled until the on-chain collection, card slots, and buyer reward supply are verified.
 
 ## The First Spark
 
