@@ -19,7 +19,7 @@
   "all_loaded_names_and_metadata_verified": true,
   "design_counts_verified": "31 designs, seven copies each",
   "public_mint_page": "https://servo-sidequest.neocities.org/#mint",
-  "first_buyer_mint_verified": false,
+  "first_buyer_mint_verified": true,
   "first_card_loading_transaction": "ztANnXy21AhCjW6VNjgVf19xVQUvqesj1E3a8hgsqB78Sd4gAoRbFnoSPqanZFRHRR7UWyNH6qyLFYRYW1V5iAT",
   "first_card_loading_verified_finalized": true,
   "card_designs": 31,
@@ -34,5 +34,12 @@
   "reward_funding_fee_lamports": 15000,
   "reward_funding_received_raw": "91140000000",
   "reward_inventory_verified_finalized": true,
-  "selection": "Core Candy Machine pseudo-random selection; predictability and influence limitation disclosed and accepted for December"
+  "selection": "Core Candy Machine pseudo-random selection; predictability and influence limitation disclosed and accepted for December",
+  "first_buyer_mint_asset": "BKQ8FaTZLnpTD2LUGEz153ZwwPsE8frEcGNLAmQp9SSJ",
+  "first_buyer_mint_name": "Card 27: Museum of Moments",
+  "first_buyer_mint_transaction": "54hodHpZZ5dx9p7tqY6YWtHCnzH8UVHxpfLgRwGx7mQnduR12K8u8yzzaBB2tTK6ua8UrkUYEMrA6huwX1T7BM5W",
+  "first_buyer_mint_net_debit_lamports": 3471620,
+  "verified_minted_count": 1,
+  "remaining_cards_at_verification": 216,
+  "remaining_bonus_inventory_required_srvo": 90720
 }
