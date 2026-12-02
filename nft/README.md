@@ -5,9 +5,11 @@ Servo is the Solana token for Side Quest Coin. Its mint address is
 
 ## Sprocket's December Pocket Cards
 
-This December set has [31 numbered Sprocket scenes](december/contact-sheet.png), each with seven possible copies: **217 cards maximum**. All designs will be in the sale from its opening. A buyer mints one surprise design at a time. Card numbers identify pictures, not release dates. The current sale plan is **0.01 SOL per card**, with mint and network costs added at checkout. The original buyer is also planned to receive **420 SRVO** after a confirmed purchase. The reward is separate from the NFT and would be delivered to the same Solana wallet address.
+This December set has [31 numbered Sprocket scenes](december/contact-sheet.png), each with seven possible copies: **217 cards maximum**. All designs are in the sale from its opening. A buyer mints one surprise design at a time. Card numbers identify pictures, not release dates. The price is **0.01 SOL per card**, with mint and network costs added at checkout. Each original mint also includes **420 SRVO**, sent separately after its confirmed purchase to the same Solana wallet address. The full initial bonus supply was verified in the creator's token account; it is not escrowed in the mint transaction.
 
-The [card metadata](december/metadata/collection.json) includes the picture's number, district, prop, and a written description. The [December preview](https://servo-sidequest.neocities.org/) is live for browsing. The sale is **not open yet**; its mint button is disabled until the on-chain collection, card slots, and buyer reward supply are verified.
+The [December mint is open](https://servo-sidequest.neocities.org/#mint). The collection, all 217 card slots, the 0.01 SOL payment rule, and bonus funding were checked on finalized Solana state. The [card metadata](december/metadata/collection.json) includes the picture's number, district, prop, and a written description. The [launch record](december/launch-record.json) contains the exact collection and sale addresses and verified setup transactions.
+
+The program mixes the remaining cards using pseudo-random selection. Skilled buyers or bots may predict or influence the result. This first set does not promise a tamper-proof random draw.
 
 ## The First Spark
 
